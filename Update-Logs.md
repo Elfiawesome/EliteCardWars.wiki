@@ -1,2 +1,1 @@
-Welcome to the EliteCardWars wiki!
-## ### # 
+v1.0.5
