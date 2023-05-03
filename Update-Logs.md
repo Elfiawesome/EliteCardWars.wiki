@@ -4,6 +4,10 @@
 ## New Character Additions
 ## New Heroes Additions
 ## Misc.
+* Added preset decks for Bots
+* Changed Bot behavior when dealing with Immune cards
+***
+
 # v1.0.5
 ## UI Changes
 * New Main Menu UI
