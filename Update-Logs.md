@@ -1,11 +1,31 @@
-# v1.0.5
+# v1.0.6
 ## Card Changes
+* Bounty Hunter Kyle now does +4 ATK to all allies when damaging and +15 HP when killing instead of a +2 ATK and +5 HP previously
+* Enforcer Jimmy now also disables enemy's SP ATKs & SP Immunity in addition to his existing ability
+* Fixed issue when Inuit Kenny would crash the game
+* Fixed issue when Princess Kenny ability won't activate on clients
+* Fixed issue when Atheon Raid Boss could be defeated using bounce/bribe/instakill/Psion Blast etc...
+* Fixed Issue when Hank J. Wimbleton with Henrietta would activate multiple times, giving player's x4 Mag Hank
+* Fixed Issue when Ability Immune for Tupperware & Chaos Hamster were not actually immune to abilites (Blast, bribe etc...)
 ## Hero Changes
+* Zavala now also heals 10 HP and +5 ATK to allies in addition to its Immunity when Ward of Dawn is activated
+* Premier Anatoly Ilych Cherdenko now gives 150% of Pt instead of +2 Pt extra
+* Premier Anatoly Ilych Cherdenko also heals 15 HP when ability is activated
 ## New Character Additions
+* Robin Tweek
+* The Master Ninjew
+* _Genshin Impact Cards_
 ## New Heroes Additions
+* Anton Castillo
+* _Original Card Wars Heroes_
 ## Misc.
 * Added preset decks for Bots
 * Changed Bot behavior when dealing with Immune cards
+* Fixed issue when damage number showed negative when target unit had DEF
+* Changed Card Positions in battlefield for cleaner look
+* Fixed issue when other player's spells were not appearing on game lobby
+* Have no idea what this was [for](scripts/player_con_MovingTurn.gml)
+
 ***
 
 # v1.0.5
