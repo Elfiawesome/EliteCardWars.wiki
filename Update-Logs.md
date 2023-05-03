@@ -1,4 +1,10 @@
 # v1.0.5
+## Card Changes
+## Hero Changes
+## New Character Additions
+## New Heroes Additions
+## Misc.
+# v1.0.5
 ## UI Changes
 * New Main Menu UI
 * New Server Host & Joining UI
