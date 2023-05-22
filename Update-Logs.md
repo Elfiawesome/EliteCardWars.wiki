@@ -1,3 +1,14 @@
+# v1.0.7 beta
+## Important Announcments
+* A _new_ **Card Wars** game is being development in the Godot 4 engine. Updates will still be rolled out for this EliteCardWars game but it would be much slower and less than before
+## Card Additions
+* **Units:**
+* Frontier Bradley, a 14/10/19;Warcry: All Allies gain Sweep ATK
+* Mintberry Crunch (evol. Frontier Bradley), a 40/15/29;Warcry: All Allies are Immune for 1 turn, Heals allies for 6 HP every turn
+* **Spells:**
+* Mintberry Crunch cereal, a 11 Pt spell that "Makes an ally immune for 1 turn, On Frontier Bradley: Transforms into Mintberry Crunch"
+## Bug Fixes
+* Fixed issue when Player Turns & Attacking Turns would go out of sync between players
 # v1.0.6
 ## Card Changes
 * Bounty Hunter Kyle now does +4 ATK to all allies when damaging and +15 HP when killing instead of a +2 ATK and +5 HP previously
