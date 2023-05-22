@@ -1,6 +1,6 @@
 # v1.0.7 beta
 ## Important Announcments
-* A _new_ **Card Wars** game is being development in the Godot 4 engine. Updates will still be rolled out for this EliteCardWars game but it would be much slower and less than before
+* A _new_ [**CardWars**](https://github.com/Elfiawesome/CardWars) game is being development in the Godot 4 engine. Updates will still be rolled out for this EliteCardWars game but it would be much slower and less than before. Once the new CardWars game stable is finished, it will be rolled out through the [GameLauncher](https://github.com/Elfiawesome/GameLauncher/releases/tag/GameLauncher).
 ## Card Additions
 * **Units:**
 * Frontier Bradley, a 14/10/19;Warcry: All Allies gain Sweep ATK
