@@ -7,8 +7,14 @@
 * Mintberry Crunch (evol. Frontier Bradley), a 40/15/29;Warcry: All Allies are Immune for 1 turn, Heals allies for 6 HP every turn
 * **Spells:**
 * Mintberry Crunch cereal, a 11 Pt spell that "Makes an ally immune for 1 turn, On Frontier Bradley: Transforms into Mintberry Crunch"
+## Hero Changes
+* Universal Elfiyan now has +5 Max Cards in addition to its original ability & now have 14 HRT instead of 10 HRT previously
 ## Bug Fixes
+* New Saving System so that when new cards are added, your old deck will not be affected
 * Fixed issue when Player Turns & Attacking Turns would go out of sync between players
+
+***
+
 # v1.0.6
 ## Card Changes
 * Bounty Hunter Kyle now does +4 ATK to all allies when damaging and +15 HP when killing instead of a +2 ATK and +5 HP previously
