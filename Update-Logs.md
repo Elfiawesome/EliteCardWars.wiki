@@ -16,6 +16,7 @@
 ## Bug Fixes
 * New Saving System so that when new cards are added, your old deck will not be affected
 * Fixed issue when Player Turns & Attacking Turns would go out of sync between players
+* Fixed issue when Spy could still bribe Atheon during the Atheon Raid Boss
 
 ***
 
