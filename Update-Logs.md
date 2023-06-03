@@ -9,6 +9,10 @@
 * Mintberry Crunch cereal, a 11 Pt spell that "Makes an ally immune for 1 turn, On Frontier Bradley: Transforms into Mintberry Crunch"
 ## Hero Changes
 * Universal Elfiyan now has +5 Max Cards in addition to its original ability & now have 14 HRT instead of 10 HRT previously
+* Engineer Patrick now have 14 HRT instead of 10 HRT previously
+* Reduced debuff given by Hacker Patrick. It will now give -20% ATK -20% HP debuff instead of a -50% debuff previously
+* King Elfiyan's 10% HP & ATK buff now rounds up instead of round down
+
 ## Bug Fixes
 * New Saving System so that when new cards are added, your old deck will not be affected
 * Fixed issue when Player Turns & Attacking Turns would go out of sync between players
